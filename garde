@@ -1,0 +1,4 @@
+<p>Salaire moyen : <?= $salaire_moyen ?></p>
+<p>Salaire maximum : <?= $salaire_max ?></p>
+<p>Salaire minimum : <?= $salaire_min ?></p>
+<p>Nombre de services : <?= $nb_SalariesService ?></p>
